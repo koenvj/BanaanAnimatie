@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Banaan Animatie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="background"></div>
+<div id="bgEffects"></div>
+
+<!-- AUDIO -->
+<audio id="ambientSound" loop></audio>
+<audio id="sfxLift"></audio>
+<audio id="sfxPeel"></audio>
+<audio id="sfxVal"></audio>
+
+<div id="loader">
+  <div class="loader-content">
+    <video id="loaderVideo" autoplay muted playsinline></video>
+    <p id="loadingText">Loading</p>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+  <div class="animation-container">
+    <video id="mainVideo" autoplay muted playsinline></video>
+  </div>
+
+  <div class="side-menu">
+    <button class="anim-btn" data-anim="lift">
+      <img class="icon" src="assets/icon-lift.png">
+      <video class="hoverVideo" muted loop playsinline></video>
+    </button>
+
+    <button class="anim-btn" data-anim="peel">
+      <img class="icon" src="assets/icon-peel.png">
+      <video class="hoverVideo" muted loop playsinline></video>
+    </button>
+
+    <button class="anim-btn" data-anim="val">
+      <img class="icon" src="assets/icon-val.png">
+      <video class="hoverVideo" muted loop playsinline></video>
+    </button>
+  </div>
+</div>
+
+<div id="cursor"></div>
+
+<!-- MUTE BUTTON -->
+<button id="muteBtn">🔊</button>
+
+<script src="script.js"></script>
+</body>
+</html>
